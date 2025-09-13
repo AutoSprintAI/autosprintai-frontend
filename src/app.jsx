@@ -17,7 +17,7 @@ const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
 const firebaseConfig = typeof __firebase_config !== 'undefined' 
     ? JSON.parse(__firebase_config) 
     : {
-        // --- IMPORTANT: PASTE YOUR FIREBASE CONFIGURATION HERE FOR LOCAL TESTING ---
+        // --- YOUR FIREBASE KEYS GO HERE ---
         apiKey: "AIzaSyCNkMZo6Ap_2BPDhr2cGfbKAHqQ2rpEbow",
         authDomain: "autosprint-ai-app.firebaseapp.com",
         projectId: "autosprint-ai-app",
@@ -31,7 +31,6 @@ const initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getFirestore(app);
-
 
 // ================================================================================================
 // --- Core App Component ---
