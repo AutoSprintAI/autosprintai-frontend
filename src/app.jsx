@@ -18,7 +18,7 @@ const firebaseConfig = typeof __firebase_config !== 'undefined'
     ? JSON.parse(__firebase_config) 
     : {
         // --- YOUR FIREBASE KEYS GO HERE ---
-        apiKey: "AIzaSyCNkMZo6Ap_2BPDhr2cGfbKAHqQ2rpEbow",
+        apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
         authDomain: "autosprint-ai-app.firebaseapp.com",
         projectId: "autosprint-ai-app",
         storageBucket: "autosprint-ai-app.firebasestorage.app",
